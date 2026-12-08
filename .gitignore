@@ -6,3 +6,7 @@
 
 # macOS hidden file
 .DS_Store
+
+#large fastq files
+#data/raw/fastq/SRP255885
+*.fastq.gz
